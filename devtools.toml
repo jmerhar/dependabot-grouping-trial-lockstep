@@ -1,0 +1,3 @@
+[renovate]
+lockstep = [["cowsay", "left-pad"]]
+cooldown_exclude = ["left-pad"]
